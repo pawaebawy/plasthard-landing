@@ -1,12 +1,15 @@
 <?php
-/**
- * Приём заявок с лендинга Пласт ХАРД.
- * Письмо уходит на MAIL_TO. На хостинге From обычно должен быть ящиком этого же домена.
- */
 declare(strict_types=1);
 
-const MAIL_TO = 'rushimvolokno@gmail.com';
-const MAIL_FROM = 'info@plast-hard.ru';
+use PHPMailer\PHPMailer\PHPMailer;
+use PHPMailer\PHPMailer\Exception;
+
+require __DIR__ . '/PHPMailer/Exception.php';
+require __DIR__ . '/PHPMailer/PHPMailer.php';
+require __DIR__ . '/PHPMailer/SMTP.php';
+
+const MAIL_TO = 'frvr17years@gmail.com';
+const MAIL_FROM = 'info@plasthard.ru';
 const MAIL_FROM_NAME = 'Пласт ХАРД';
 
 header('Content-Type: application/json; charset=utf-8');
@@ -89,31 +92,46 @@ $lines[] = 'Время: ' . date('d.m.Y H:i');
 
 $body = implode("\n", $lines);
 
-$fromName = encode_header(MAIL_FROM_NAME);
-$headers = [
-    'MIME-Version: 1.0',
-    'Content-Type: text/plain; charset=UTF-8',
-    'Content-Transfer-Encoding: 8bit',
-    'From: ' . $fromName . ' <' . MAIL_FROM . '>',
-];
+$mail = new PHPMailer(true);
 
-if ($email !== '') {
-    $headers[] = 'Reply-To: ' . $email;
-}
+try {
+    $mail->isSMTP();
+    $mail->Host       = 'smtp.timeweb.ru';
+    $mail->SMTPAuth   = true;
+    $mail->Username   = 'info@plasthard.ru';
+    $mail->Password   = 'PiZfuIiQCwfDsw';
+    $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
+    $mail->Port       = 465;
+    $mail->CharSet    = 'UTF-8';
+    // $mail->SMTPDebug = 2;
+    // $mail->Debugoutput = 'error_log';
 
-$sent = mail(
-    MAIL_TO,
-    encode_header($subject),
-    $body,
-    implode("\r\n", $headers),
-    '-f' . MAIL_FROM
-);
+    $mail->SMTPOptions = [
+        'ssl' => [
+            'verify_peer' => false,
+            'verify_peer_name' => false,
+            'allow_self_signed' => true,
+            'timeout' => 10,
+        ],
+    ];
 
-if (!$sent) {
+    $mail->setFrom(MAIL_FROM, MAIL_FROM_NAME);
+    $mail->addAddress(MAIL_TO);
+
+    if ($email !== '') {
+        $mail->addReplyTo($email);
+    }
+
+    $mail->Subject = $subject;
+    $mail->Body    = $body;
+
+    $mail->send();
+    respond(200, ['ok' => true]);
+
+} catch (Exception $e) {
+    error_log('PHPMailer Error: ' . $mail->ErrorInfo);
     respond(500, ['ok' => false, 'error' => 'Не удалось отправить заявку']);
 }
-
-respond(200, ['ok' => true]);
 
 function respond(int $status, array $payload): void
 {
@@ -184,13 +202,4 @@ function limit_text(string $value, int $max): string
 function text_length(string $value): int
 {
     return function_exists('mb_strlen') ? mb_strlen($value) : strlen($value);
-}
-
-function encode_header(string $value): string
-{
-    if (function_exists('mb_encode_mimeheader')) {
-        return mb_encode_mimeheader($value, 'UTF-8', 'B', "\r\n");
-    }
-
-    return '=?UTF-8?B?' . base64_encode($value) . '?=';
 }
