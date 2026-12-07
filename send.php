@@ -9,7 +9,7 @@ require __DIR__ . '/PHPMailer/PHPMailer.php';
 require __DIR__ . '/PHPMailer/SMTP.php';
 
 const MAIL_TO = [
-    'rushimvolokno@gmail.com'
+    'rushimvolokno@gmail.com',
     'mansurovaea@mail.ru',
     'mail@tsunami.group',
     'frvr17years@gmail.com',
