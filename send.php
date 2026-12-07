@@ -8,7 +8,12 @@ require __DIR__ . '/PHPMailer/Exception.php';
 require __DIR__ . '/PHPMailer/PHPMailer.php';
 require __DIR__ . '/PHPMailer/SMTP.php';
 
-const MAIL_TO = 'frvr17years@gmail.com';
+const MAIL_TO = [
+    'rushimvolokno@gmail.com'
+    'mansurovaea@mail.ru',
+    'mail@tsunami.group',
+    'frvr17years@gmail.com',
+];
 const MAIL_FROM = 'info@plasthard.ru';
 const MAIL_FROM_NAME = 'Пласт ХАРД';
 
@@ -99,7 +104,7 @@ try {
     $mail->Host       = 'smtp.timeweb.ru';
     $mail->SMTPAuth   = true;
     $mail->Username   = 'info@plasthard.ru';
-    $mail->Password   = 'PiZfuIiQCwfDsw';
+    $mail->Password   = 'rAtFanN3eFtFDn';
     $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
     $mail->Port       = 465;
     $mail->CharSet    = 'UTF-8';
@@ -116,8 +121,9 @@ try {
     ];
 
     $mail->setFrom(MAIL_FROM, MAIL_FROM_NAME);
-    $mail->addAddress(MAIL_TO);
-
+    foreach (MAIL_TO as $recipient) {
+        $mail->addAddress($recipient);
+    }
     if ($email !== '') {
         $mail->addReplyTo($email);
     }
