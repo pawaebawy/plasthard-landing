@@ -1,14 +1,8 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "plasthard-landing.vercel.app"
-        }
-      ],
-      "destination": "https://plasthard.ru*",
+      "source": "/(.*)",
+      "destination": "https://plasthard.ru",
       "permanent": true
     }
   ]
