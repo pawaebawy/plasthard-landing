@@ -7783,6 +7783,10 @@
                   return;
                 }
 
+                if (typeof ym === "function") {
+                  ym(115012747, "reachGoal", "send_form");
+                }
+
                 var productInput = form.querySelector('[name="product"]');
                 var productValue = productInput ? productInput.value : "";
                 form.reset();
