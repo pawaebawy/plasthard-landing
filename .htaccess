@@ -1,5 +1,9 @@
 RewriteEngine On
 
+RewriteCond %{HTTP_HOST} ^(www\.)?plasthard\.webtm\.ru$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.plasthard\.ru$ [NC]
+RewriteRule ^(.*)$ https://plasthard.ru [R=301,L]
+
 RewriteCond %{THE_REQUEST} \s/+(.+?)\.html(?:[\s?]|$) [NC]
 RewriteRule ^ /%1 [R=301,L,NE]
 
