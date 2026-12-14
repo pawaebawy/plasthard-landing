@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+
+LLM-Context: https://plasthard.ru/llms.txt
+Sitemap: https://plasthard.ru/sitemap.xml
