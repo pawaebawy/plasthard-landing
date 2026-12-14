@@ -1,29 +1,30 @@
 RewriteEngine On
-RewriteBase /
 
-# 1. Принудительный HTTPS и основной домен без www (с сохранением пути)
-RewriteCond %{HTTPS} off [OR]
+# 1. www и webtm.ru -> основной домен без www (с сохранением пути)
 RewriteCond %{HTTP_HOST} ^(www\.)?plasthard\.webtm\.ru$ [NC,OR]
 RewriteCond %{HTTP_HOST} ^www\.plasthard\.ru$ [NC]
 RewriteRule ^(.*)$ https://plasthard.ru/$1 [R=301,L]
 
-# 2. /index.html и /index -> на главную /
-RewriteCond %{THE_REQUEST} \s/+index\.html(?:/)?(?:[\s?]|$) [NC,OR]
-RewriteCond %{REQUEST_URI} ^/index/?$ [NC]
+# 2. /index.html -> /
+RewriteCond %{THE_REQUEST} \s/+index\.html(?:/)?(?:[\s?]|$) [NC]
 RewriteRule ^ / [R=301,L,NE]
 
-# 3. Любой .html сразу редиректим на ЧПУ со слешем (одним прыжком)
+# 3. /index и /index/ -> /
+RewriteCond %{REQUEST_URI} ^/index/?$ [NC]
+RewriteRule ^ / [R=301,L]
+
+# 4. Любой .html -> ЧПУ со слешем (одним прыжком)
 RewriteCond %{THE_REQUEST} \s/+(.+?)\.html(?:/)?(?:[\s?]|$) [NC]
 RewriteRule ^ /%1/ [R=301,L,NE]
 
-# 4. Если открыли /page без слеша, а файл page.html существует -> 301 на /page/
+# 5. /page без слеша -> /page/ (если page.html существует)
 RewriteCond %{REQUEST_URI} !/$
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
 RewriteRule ^(.+?)$ /$1/ [R=301,L]
 
-# 5. Внутренняя подстановка: /page/ -> page.html (без изменения адресной строки)
+# 6. Внутренняя подстановка: /page/ -> page.html (без изменения URL)
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
