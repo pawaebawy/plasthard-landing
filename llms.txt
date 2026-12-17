@@ -34,4 +34,5 @@
 - [Политика использования cookie](https://plasthard.ru/cookie-policy/): Правила использования файлов cookie.
 - [Согласие на обработку персональных данных](https://plasthard.ru/personal-data-consent/): Условия согласия на обработку данных.
 - [Согласие на использование cookie](https://plasthard.ru/cookie-consent/): Условия согласия на использование cookie.
+- [Реквизиты](https://plasthard.ru/requisites/): Реквизиты ООО ТОРГОВЫЙ ДОМ "РУСХИМВОЛОКНО".
 - [Карта сайта](https://plasthard.ru/sitemap.xml): XML-карта сайта.
