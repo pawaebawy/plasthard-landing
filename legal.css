@@ -1,5 +1,6 @@
 :root {
   --bg: #f6f8fb;
+  --bg-alt: #eaf1f8;
   --text: #0f2744;
   --muted: #5b7089;
   --cyan: #0e7ba8;
@@ -27,6 +28,20 @@ body {
   color: var(--text);
   line-height: 1.65;
   font-size: 16px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-alt);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(14, 123, 168, 0.35);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan);
 }
 a {
   color: inherit;
