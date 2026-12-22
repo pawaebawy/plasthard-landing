@@ -56,6 +56,17 @@ $$("[data-open-modal]").forEach(function (btn) {
   });
 });
 
+$$(".product-card").forEach(function (card) {
+  card.addEventListener("click", function (e) {
+    if (e.target.closest("a, [data-open-modal]")) {
+      return;
+    }
+    var btn = card.querySelector("[data-open-modal]");
+    openModal(btn ? btn.getAttribute("data-product") : "");
+    closeNav();
+  });
+});
+
 $$("[data-close-modal]").forEach(function (btn) {
   btn.addEventListener("click", closeModal);
 });

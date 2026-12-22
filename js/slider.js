@@ -15,15 +15,6 @@ if (track && prevBtn && nextBtn) {
   var cards = $$(".product-card", track);
   var slideIndex = 0;
 
-  cards.forEach(function (card) {
-    card.addEventListener("click", function () {
-      var btn = card.querySelector("[data-open-modal]");
-      if (btn) {
-        openModal(btn.getAttribute("data-product"));
-      }
-    });
-  });
-
   function getPerView() {
     var w = window.innerWidth;
     if (w > 960) {

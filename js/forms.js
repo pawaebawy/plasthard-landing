@@ -137,7 +137,7 @@ function initForm(form, fields, consentWrap, consentError, successEl) {
     payload.set("form", form.id === "modalForm" ? "callback" : "lead");
     payload.set("consent", "1");
 
-    fetch("send.php", {
+    fetch("/send.php", {
       method: "POST",
       body: payload,
       headers: { Accept: "application/json" },
