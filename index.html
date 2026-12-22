@@ -299,6 +299,70 @@
                   "@type": "Answer",
                   "text": "Да. Пласт ХАРД относится к группе негорючих материалов (НГ) с низкой дымообразующей способностью (G1). Протоколы испытаний предоставляются по запросу и могут быть использованы при прохождении экспертизы проектной документации."
                 }
+              },
+              {
+                "@type": "Question",
+                "name": "Для каких конструкций подходит Пласт ХАРД Стандарт?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Пласт ХАРД Стандарт — теплоизоляция для вертикальных конструкций из 100% полиэфирного волокна. Материал выпускается в плитах и рулонах толщиной 50–200 мм. Плотность подбирается под проект."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Как поставляется Пласт ХАРД Стандарт?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Упаковка: 5 листов 600×1200×100 мм, вес 3,6 кг. Волокно скрепляется термически, без фенолформальдегидных смол, без фенола."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Для каких конструкций подходит Пласт ХАРД Улучшенный?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Пласт ХАРД Улучшенный — теплоизоляция для вертикальных конструкций из 100% полиэфирного волокна. Материал выпускается плитами толщиной 50–100 мм. Плотность подбирается под проект."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Как поставляется Пласт ХАРД Улучшенный?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Упаковка: 5 листов 600×1200×100 мм, вес 4,32 кг. Волокно скрепляется термически, без фенолформальдегидных смол, без фенола."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Где применяют Пласт ХАРД ШУМ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Пласт ХАРД ШУМ — шумопоглощающая плита из полиэфирного волокна. Она держит геометрию и снижает шум средних и высоких частот в стенах, перегородках, потолках и полах по лагам."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Как поставляется Пласт ХАРД ШУМ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Материал поставляется плитами. Упаковка: 20 листов 1000×1500×2 см, плотность 1000 г."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Для чего нужен межвенцовый утеплитель синтетический?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Это термоскреплённый материал для стыков между брёвнами и брусом. 100% полиэфир без клея и химических связующих — вместо джута, льна и мха."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Как поставляется межвенцовый утеплитель синтетический?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Материал поставляется рулонами. Набор: 5 роликов 0,15×10 м, плотность 300 г."
+                }
               }
             ]
           }
@@ -2139,6 +2203,43 @@
       .faq-head {
         text-align: center;
         margin-bottom: 34px;
+      }
+      .faq-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 28px;
+      }
+      .faq-tab {
+        padding: 10px 18px;
+        border-radius: 100px;
+        border: 1px solid rgba(14, 123, 168, 0.24);
+        background: #fff;
+        color: var(--muted);
+        font-size: 13.5px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        box-sizing: border-box;
+        box-shadow: var(--shadow-sm);
+        max-width: 100%;
+        white-space: normal;
+        text-align: center;
+        line-height: 1.35;
+      }
+      .faq-tab:hover {
+        color: var(--cyan);
+        border-color: rgba(14, 123, 168, 0.5);
+      }
+      .faq-tab.active {
+        background: var(--cyan);
+        border-color: var(--cyan);
+        color: #fff;
+        box-shadow: 0 8px 20px rgba(14, 123, 168, 0.28);
+      }
+      .faq-list[hidden] {
+        display: none;
       }
       .faq-item {
         border: 1px solid rgba(15, 39, 68, 0.08);
@@ -6676,7 +6777,71 @@
               <h2 class="section-title">Частые вопросы</h2>
             </div>
 
-            <div class="faq-list reveal-group">
+            <div class="faq-tabs" id="faqTabs" role="tablist" aria-label="Темы вопросов">
+              <button
+                type="button"
+                class="faq-tab active"
+                data-faq-tab="general"
+                role="tab"
+                aria-selected="true"
+                aria-controls="faq-panel-general"
+                id="faq-tab-general"
+              >
+                Общие вопросы
+              </button>
+              <button
+                type="button"
+                class="faq-tab"
+                data-faq-tab="standard"
+                role="tab"
+                aria-selected="false"
+                aria-controls="faq-panel-standard"
+                id="faq-tab-standard"
+              >
+                Пласт ХАРД Стандарт
+              </button>
+              <button
+                type="button"
+                class="faq-tab"
+                data-faq-tab="improved"
+                role="tab"
+                aria-selected="false"
+                aria-controls="faq-panel-improved"
+                id="faq-tab-improved"
+              >
+                Пласт ХАРД Улучшенный
+              </button>
+              <button
+                type="button"
+                class="faq-tab"
+                data-faq-tab="shum"
+                role="tab"
+                aria-selected="false"
+                aria-controls="faq-panel-shum"
+                id="faq-tab-shum"
+              >
+                Пласт ХАРД ШУМ
+              </button>
+              <button
+                type="button"
+                class="faq-tab"
+                data-faq-tab="mezh"
+                role="tab"
+                aria-selected="false"
+                aria-controls="faq-panel-mezh"
+                id="faq-tab-mezh"
+              >
+                Межвенцовый утеплитель синтетический
+              </button>
+            </div>
+
+            <div
+              class="faq-list reveal-group"
+              id="faq-panel-general"
+              data-faq-panel="general"
+              role="tabpanel"
+              aria-labelledby="faq-tab-general"
+            >
               <div class="faq-item">
                 <button type="button" class="faq-q">
                   Какой минимальный объём заказа для юридических лиц?
@@ -6775,6 +6940,151 @@
                     испытаний предоставляются по запросу и могут быть
                     использованы при прохождении экспертизы проектной
                     документации.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="faq-list"
+              id="faq-panel-standard"
+              data-faq-panel="standard"
+              role="tabpanel"
+              aria-labelledby="faq-tab-standard"
+              hidden
+            >
+              <div class="faq-item">
+                <button type="button" class="faq-q">
+                  Для каких конструкций подходит Пласт ХАРД Стандарт?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a">
+                  <div class="faq-a-inner">
+                    Пласт ХАРД Стандарт — теплоизоляция для вертикальных
+                    конструкций из 100% полиэфирного волокна. Материал
+                    выпускается в плитах и рулонах толщиной 50–200 мм. Плотность
+                    подбирается под проект.
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-q">
+                  Как поставляется Пласт ХАРД Стандарт?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a">
+                  <div class="faq-a-inner">
+                    Упаковка: 5 листов 600×1200×100 мм, вес 3,6 кг. Волокно
+                    скрепляется термически, без фенолформальдегидных смол, без
+                    фенола.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="faq-list"
+              id="faq-panel-improved"
+              data-faq-panel="improved"
+              role="tabpanel"
+              aria-labelledby="faq-tab-improved"
+              hidden
+            >
+              <div class="faq-item">
+                <button type="button" class="faq-q">
+                  Для каких конструкций подходит Пласт ХАРД Улучшенный?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a">
+                  <div class="faq-a-inner">
+                    Пласт ХАРД Улучшенный — теплоизоляция для вертикальных
+                    конструкций из 100% полиэфирного волокна. Материал
+                    выпускается плитами толщиной 50–100 мм. Плотность
+                    подбирается под проект.
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-q">
+                  Как поставляется Пласт ХАРД Улучшенный?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a">
+                  <div class="faq-a-inner">
+                    Упаковка: 5 листов 600×1200×100 мм, вес 4,32 кг. Волокно
+                    скрепляется термически, без фенолформальдегидных смол, без
+                    фенола.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="faq-list"
+              id="faq-panel-shum"
+              data-faq-panel="shum"
+              role="tabpanel"
+              aria-labelledby="faq-tab-shum"
+              hidden
+            >
+              <div class="faq-item">
+                <button type="button" class="faq-q">
+                  Где применяют Пласт ХАРД ШУМ?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a">
+                  <div class="faq-a-inner">
+                    Пласт ХАРД ШУМ — шумопоглощающая плита из полиэфирного
+                    волокна. Она держит геометрию и снижает шум средних и
+                    высоких частот в стенах, перегородках, потолках и полах по
+                    лагам.
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-q">
+                  Как поставляется Пласт ХАРД ШУМ?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a">
+                  <div class="faq-a-inner">
+                    Материал поставляется плитами. Упаковка: 20 листов
+                    1000×1500×2 см, плотность 1000 г.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="faq-list"
+              id="faq-panel-mezh"
+              data-faq-panel="mezh"
+              role="tabpanel"
+              aria-labelledby="faq-tab-mezh"
+              hidden
+            >
+              <div class="faq-item">
+                <button type="button" class="faq-q">
+                  Для чего нужен межвенцовый утеплитель синтетический?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a">
+                  <div class="faq-a-inner">
+                    Это термоскреплённый материал для стыков между брёвнами и
+                    брусом. 100% полиэфир без клея и химических связующих —
+                    вместо джута, льна и мха.
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-q">
+                  Как поставляется межвенцовый утеплитель синтетический?
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a">
+                  <div class="faq-a-inner">
+                    Материал поставляется рулонами. Набор: 5 роликов 0,15×10 м,
+                    плотность 300 г.
                   </div>
                 </div>
               </div>
@@ -8172,6 +8482,33 @@
      9. FAQ-АККОРДЕОН
      -------------------------------------------------------- */
         var faqItems = $$(".faq-item");
+        var faqTabs = $$(".faq-tab");
+        var faqPanels = $$("[data-faq-panel]");
+
+        function closeFaqItems() {
+          faqItems.forEach(function (item) {
+            item.classList.remove("open");
+            var answer = $(".faq-a", item);
+            if (answer) {
+              answer.style.maxHeight = "0px";
+            }
+          });
+        }
+
+        faqTabs.forEach(function (tab) {
+          tab.addEventListener("click", function () {
+            var key = tab.dataset.faqTab;
+            faqTabs.forEach(function (other) {
+              var isActive = other === tab;
+              other.classList.toggle("active", isActive);
+              other.setAttribute("aria-selected", isActive ? "true" : "false");
+            });
+            faqPanels.forEach(function (panel) {
+              panel.hidden = panel.dataset.faqPanel !== key;
+            });
+            closeFaqItems();
+          });
+        });
 
         faqItems.forEach(function (item) {
           var question = $(".faq-q", item);
