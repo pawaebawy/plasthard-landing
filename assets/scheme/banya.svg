@@ -1,0 +1,393 @@
+<svg
+  class="scheme-svg scheme-scene scheme-scene--banya"
+  viewBox="0 0 620 480"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-label="Дача и баня"
+>
+  <defs>
+    <linearGradient id="banyaSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7fbfe" />
+      <stop offset="100%" stop-color="#e7f1f8" />
+    </linearGradient>
+    <linearGradient id="banyaGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4fcff" />
+      <stop offset="100%" stop-color="#b9e4f4" />
+    </linearGradient>
+    <linearGradient id="banyaWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#eef4f9" />
+    </linearGradient>
+    <pattern
+      id="banyaHatch"
+      width="9"
+      height="9"
+      patternUnits="userSpaceOnUse"
+      patternTransform="rotate(45)"
+    >
+      <line
+        x1="0"
+        y1="0"
+        x2="0"
+        y2="9"
+        stroke="rgba(14,123,168,0.45)"
+        stroke-width="1.6"
+      />
+    </pattern>
+  </defs>
+
+  <rect width="620" height="480" fill="url(#banyaSky)" />
+  <circle cx="300" cy="68" r="32" fill="rgba(48,177,232,0.16)" />
+  <circle cx="300" cy="68" r="18" fill="rgba(48,177,232,0.18)" />
+  <g fill="rgba(255,255,255,0.85)">
+    <ellipse cx="92" cy="62" rx="28" ry="12" />
+    <ellipse cx="116" cy="56" rx="20" ry="13" />
+    <ellipse cx="72" cy="60" rx="16" ry="10" />
+  </g>
+
+  <rect x="0" y="412" width="620" height="68" fill="#e3eef6" />
+  <ellipse
+    cx="300"
+    cy="418"
+    rx="240"
+    ry="11"
+    fill="rgba(15,39,68,0.07)"
+  />
+
+  <g>
+    <polygon
+      points="52,246 166,124 280,246"
+      fill="url(#banyaWall)"
+      stroke="#0e7ba8"
+      stroke-width="1.8"
+      stroke-linejoin="round"
+    />
+    <polygon
+      points="108,228 166,168 224,228"
+      fill="url(#banyaHatch)"
+      opacity="0.4"
+    />
+    <rect
+      x="150"
+      y="176"
+      width="32"
+      height="26"
+      rx="2"
+      fill="#ffffff"
+      stroke="#0e7ba8"
+      stroke-width="1.5"
+    />
+    <rect
+      x="156"
+      y="182"
+      width="8"
+      height="8"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="168"
+      y="182"
+      width="8"
+      height="8"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="156"
+      y="192"
+      width="8"
+      height="6"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="168"
+      y="192"
+      width="8"
+      height="6"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="78"
+      y="246"
+      width="176"
+      height="154"
+      fill="url(#banyaWall)"
+      stroke="#0e7ba8"
+      stroke-width="1.8"
+    />
+    <rect
+      x="96"
+      y="278"
+      width="42"
+      height="36"
+      rx="2"
+      fill="#ffffff"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <rect
+      x="102"
+      y="284"
+      width="12"
+      height="12"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="118"
+      y="284"
+      width="12"
+      height="12"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="102"
+      y="298"
+      width="12"
+      height="10"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="118"
+      y="298"
+      width="12"
+      height="10"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="186"
+      y="278"
+      width="42"
+      height="36"
+      rx="2"
+      fill="#ffffff"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <rect
+      x="192"
+      y="284"
+      width="12"
+      height="12"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="208"
+      y="284"
+      width="12"
+      height="12"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="192"
+      y="298"
+      width="12"
+      height="10"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="208"
+      y="298"
+      width="12"
+      height="10"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="138"
+      y="332"
+      width="40"
+      height="68"
+      rx="3"
+      fill="#fff7f8"
+      stroke="#990033"
+      stroke-width="1.8"
+    />
+    <rect
+      x="144"
+      y="340"
+      width="28"
+      height="22"
+      rx="2"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.2"
+    />
+    <rect
+      x="144"
+      y="366"
+      width="28"
+      height="22"
+      rx="2"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.2"
+    />
+    <circle cx="168" cy="380" r="2.4" fill="#990033" />
+    <rect
+      x="126"
+      y="400"
+      width="64"
+      height="6"
+      rx="1"
+      fill="#d7e3ee"
+    />
+  </g>
+
+  <g>
+    <polygon
+      points="352,286 470,176 588,286"
+      fill="url(#banyaWall)"
+      stroke="#0e7ba8"
+      stroke-width="1.8"
+      stroke-linejoin="round"
+    />
+    <rect
+      x="376"
+      y="286"
+      width="188"
+      height="114"
+      fill="url(#banyaWall)"
+      stroke="#0e7ba8"
+      stroke-width="1.8"
+    />
+    <line
+      x1="376"
+      y1="306"
+      x2="564"
+      y2="306"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.3"
+    />
+    <line
+      x1="376"
+      y1="326"
+      x2="564"
+      y2="326"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.3"
+    />
+    <line
+      x1="376"
+      y1="346"
+      x2="564"
+      y2="346"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.3"
+    />
+    <line
+      x1="376"
+      y1="366"
+      x2="564"
+      y2="366"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.3"
+    />
+    <line
+      x1="376"
+      y1="386"
+      x2="564"
+      y2="386"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.3"
+    />
+    <rect
+      x="456"
+      y="148"
+      width="20"
+      height="58"
+      rx="1"
+      fill="#f7fbfe"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <rect
+      x="448"
+      y="140"
+      width="36"
+      height="12"
+      rx="2"
+      fill="#ffffff"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <g
+      fill="rgba(255,255,255,0.92)"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.2"
+    >
+      <ellipse cx="478" cy="118" rx="14" ry="8" />
+      <ellipse cx="496" cy="102" rx="16" ry="9" />
+      <ellipse cx="468" cy="88" rx="14" ry="8" />
+    </g>
+    <rect
+      x="470"
+      y="312"
+      width="40"
+      height="32"
+      rx="2"
+      fill="#ffffff"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <rect
+      x="476"
+      y="318"
+      width="12"
+      height="10"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="492"
+      y="318"
+      width="12"
+      height="10"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="476"
+      y="330"
+      width="12"
+      height="8"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="492"
+      y="330"
+      width="12"
+      height="8"
+      fill="url(#banyaGlass)"
+    />
+    <rect
+      x="400"
+      y="336"
+      width="38"
+      height="64"
+      rx="3"
+      fill="#fff7f8"
+      stroke="#990033"
+      stroke-width="1.8"
+    />
+    <rect
+      x="406"
+      y="344"
+      width="26"
+      height="20"
+      rx="2"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.2"
+    />
+    <rect
+      x="406"
+      y="368"
+      width="26"
+      height="20"
+      rx="2"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.2"
+    />
+    <circle cx="428" cy="380" r="2.2" fill="#990033" />
+  </g>
+
+  <line class="ground-line" x1="28" y1="412" x2="78" y2="412" />
+  <line class="ground-line" x1="564" y1="412" x2="592" y2="412" />
+</svg>

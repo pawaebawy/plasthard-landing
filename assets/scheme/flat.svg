@@ -1,0 +1,405 @@
+<svg
+  class="scheme-svg scheme-scene scheme-scene--flat"
+  viewBox="0 0 620 480"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-label="Иллюстрация многоквартирного дома"
+>
+  <defs>
+    <linearGradient id="aptSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7fbfe" />
+      <stop offset="100%" stop-color="#e7f1f8" />
+    </linearGradient>
+    <linearGradient id="aptGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4fcff" />
+      <stop offset="100%" stop-color="#b9e4f4" />
+    </linearGradient>
+    <linearGradient id="aptWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#eef4f9" />
+    </linearGradient>
+    <pattern
+      id="aptHatch"
+      width="9"
+      height="9"
+      patternUnits="userSpaceOnUse"
+      patternTransform="rotate(45)"
+    >
+      <line
+        x1="0"
+        y1="0"
+        x2="0"
+        y2="9"
+        stroke="rgba(14,123,168,0.45)"
+        stroke-width="1.6"
+      />
+    </pattern>
+    <symbol id="aptWindow" viewBox="0 0 44 46">
+      <rect
+        width="44"
+        height="40"
+        rx="3"
+        fill="#ffffff"
+        stroke="#0e7ba8"
+        stroke-width="1.8"
+      />
+      <rect
+        x="4"
+        y="4"
+        width="16"
+        height="14"
+        fill="url(#aptGlass)"
+      />
+      <rect
+        x="24"
+        y="4"
+        width="16"
+        height="14"
+        fill="url(#aptGlass)"
+      />
+      <rect
+        x="4"
+        y="22"
+        width="16"
+        height="14"
+        fill="url(#aptGlass)"
+      />
+      <rect
+        x="24"
+        y="22"
+        width="16"
+        height="14"
+        fill="url(#aptGlass)"
+      />
+      <path
+        d="M7 9 L18 5"
+        stroke="rgba(255,255,255,0.95)"
+        stroke-width="1.8"
+        stroke-linecap="round"
+      />
+      <rect
+        x="6"
+        y="40"
+        width="32"
+        height="5"
+        rx="1"
+        fill="#d5e3ee"
+      />
+    </symbol>
+  </defs>
+
+  <rect width="620" height="480" fill="url(#aptSky)" />
+  <circle cx="86" cy="78" r="36" fill="rgba(48,177,232,0.16)" />
+  <circle cx="86" cy="78" r="22" fill="rgba(48,177,232,0.18)" />
+  <g fill="rgba(255,255,255,0.85)">
+    <ellipse cx="500" cy="70" rx="34" ry="15" />
+    <ellipse cx="528" cy="64" rx="24" ry="16" />
+    <ellipse cx="476" cy="68" rx="20" ry="12" />
+  </g>
+
+  <rect x="0" y="412" width="620" height="68" fill="#e3eef6" />
+  <ellipse
+    cx="318"
+    cy="418"
+    rx="210"
+    ry="12"
+    fill="rgba(15,39,68,0.07)"
+  />
+
+  <rect
+    x="168"
+    y="86"
+    width="292"
+    height="326"
+    fill="url(#aptWall)"
+    stroke="#0e7ba8"
+    stroke-width="1.8"
+  />
+  <rect
+    x="154"
+    y="70"
+    width="320"
+    height="22"
+    rx="3"
+    fill="#ffffff"
+    stroke="#0e7ba8"
+    stroke-width="1.8"
+  />
+  <rect
+    x="176"
+    y="96"
+    width="276"
+    height="16"
+    fill="url(#aptHatch)"
+    opacity="0.55"
+  />
+
+  <line
+    x1="168"
+    y1="176"
+    x2="460"
+    y2="176"
+    stroke="rgba(14,123,168,0.4)"
+    stroke-width="1.4"
+  />
+  <line
+    x1="168"
+    y1="254"
+    x2="460"
+    y2="254"
+    stroke="rgba(14,123,168,0.4)"
+    stroke-width="1.4"
+  />
+  <line
+    x1="168"
+    y1="332"
+    x2="460"
+    y2="332"
+    stroke="rgba(14,123,168,0.4)"
+    stroke-width="1.4"
+  />
+
+  <use href="#aptWindow" x="190" y="112" width="44" height="46" />
+  <use href="#aptWindow" x="248" y="112" width="44" height="46" />
+  <use href="#aptWindow" x="352" y="112" width="44" height="46" />
+  <use href="#aptWindow" x="406" y="112" width="44" height="46" />
+
+  <use href="#aptWindow" x="190" y="190" width="44" height="46" />
+  <use href="#aptWindow" x="248" y="190" width="44" height="46" />
+  <use href="#aptWindow" x="352" y="190" width="44" height="46" />
+  <use href="#aptWindow" x="406" y="190" width="44" height="46" />
+
+  <use href="#aptWindow" x="190" y="268" width="44" height="46" />
+  <use href="#aptWindow" x="248" y="268" width="44" height="46" />
+  <use href="#aptWindow" x="352" y="268" width="44" height="46" />
+  <use href="#aptWindow" x="406" y="268" width="44" height="46" />
+
+  <g>
+    <rect
+      x="460"
+      y="116"
+      width="52"
+      height="52"
+      fill="rgba(255,255,255,0.45)"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <line
+      x1="460"
+      y1="132"
+      x2="512"
+      y2="132"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+    <line
+      x1="478"
+      y1="116"
+      x2="478"
+      y2="168"
+      stroke="rgba(14,123,168,0.45)"
+      stroke-width="1.3"
+    />
+    <line
+      x1="496"
+      y1="116"
+      x2="496"
+      y2="168"
+      stroke="rgba(14,123,168,0.45)"
+      stroke-width="1.3"
+    />
+    <rect
+      x="456"
+      y="168"
+      width="60"
+      height="8"
+      rx="1"
+      fill="#d7e6f1"
+      stroke="#0e7ba8"
+      stroke-width="1.3"
+    />
+  </g>
+  <g>
+    <rect
+      x="460"
+      y="194"
+      width="52"
+      height="52"
+      fill="rgba(255,255,255,0.45)"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <line
+      x1="460"
+      y1="210"
+      x2="512"
+      y2="210"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+    <line
+      x1="478"
+      y1="194"
+      x2="478"
+      y2="246"
+      stroke="rgba(14,123,168,0.45)"
+      stroke-width="1.3"
+    />
+    <line
+      x1="496"
+      y1="194"
+      x2="496"
+      y2="246"
+      stroke="rgba(14,123,168,0.45)"
+      stroke-width="1.3"
+    />
+    <rect
+      x="456"
+      y="246"
+      width="60"
+      height="8"
+      rx="1"
+      fill="#d7e6f1"
+      stroke="#0e7ba8"
+      stroke-width="1.3"
+    />
+  </g>
+  <g>
+    <rect
+      x="460"
+      y="272"
+      width="52"
+      height="52"
+      fill="rgba(255,255,255,0.45)"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <line
+      x1="460"
+      y1="288"
+      x2="512"
+      y2="288"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+    <line
+      x1="478"
+      y1="272"
+      x2="478"
+      y2="324"
+      stroke="rgba(14,123,168,0.45)"
+      stroke-width="1.3"
+    />
+    <line
+      x1="496"
+      y1="272"
+      x2="496"
+      y2="324"
+      stroke="rgba(14,123,168,0.45)"
+      stroke-width="1.3"
+    />
+    <rect
+      x="456"
+      y="324"
+      width="60"
+      height="8"
+      rx="1"
+      fill="#d7e6f1"
+      stroke="#0e7ba8"
+      stroke-width="1.3"
+    />
+  </g>
+
+  <use href="#aptWindow" x="190" y="348" width="44" height="46" />
+  <use href="#aptWindow" x="248" y="348" width="44" height="46" />
+
+  <g>
+    <rect
+      x="372"
+      y="346"
+      width="44"
+      height="66"
+      rx="3"
+      fill="#fff7f8"
+      stroke="#990033"
+      stroke-width="1.8"
+    />
+    <rect
+      x="378"
+      y="356"
+      width="32"
+      height="22"
+      rx="2"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.3"
+    />
+    <rect
+      x="378"
+      y="382"
+      width="32"
+      height="22"
+      rx="2"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.3"
+    />
+    <circle cx="406" cy="390" r="2.6" fill="#990033" />
+    <rect
+      x="360"
+      y="406"
+      width="68"
+      height="6"
+      rx="1"
+      fill="#d7e3ee"
+    />
+  </g>
+
+  <rect
+    x="196"
+    y="48"
+    width="16"
+    height="22"
+    rx="1"
+    fill="#f7fbfe"
+    stroke="#0e7ba8"
+    stroke-width="1.5"
+  />
+  <rect
+    x="220"
+    y="56"
+    width="12"
+    height="14"
+    rx="1"
+    fill="#f7fbfe"
+    stroke="#0e7ba8"
+    stroke-width="1.5"
+  />
+
+  <g>
+    <path
+      d="M72 412V356"
+      stroke="#8eabbf"
+      stroke-width="6"
+      stroke-linecap="round"
+    />
+    <g
+      fill="rgba(14,123,168,0.15)"
+      stroke="#0e7ba8"
+      stroke-width="1.5"
+      stroke-linejoin="round"
+    >
+      <path
+        d="M34 360C28 360 26 350 32 344C30 334 40 324 50 330C54 318 70 320 70 334C80 330 86 342 78 352C84 360 76 372 64 368C56 378 40 374 34 360Z"
+      />
+      <path
+        d="M72 362C64 362 62 350 70 344C66 332 78 322 90 330C96 316 114 318 116 334C128 330 132 346 120 354C126 364 114 376 100 368C92 378 76 372 72 362Z"
+      />
+      <path
+        d="M54 340C48 340 46 330 52 326C50 316 60 308 70 314C76 302 92 304 94 318C104 312 112 324 104 334C110 342 100 352 88 346C80 354 62 350 54 340Z"
+      />
+    </g>
+  </g>
+  <line class="ground-line" x1="36" y1="412" x2="168" y2="412" />
+  <line class="ground-line" x1="460" y1="412" x2="584" y2="412" />
+</svg>

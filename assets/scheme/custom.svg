@@ -1,0 +1,397 @@
+<svg
+  class="scheme-svg scheme-scene scheme-scene--custom"
+  viewBox="0 0 620 480"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-label="Улей и теплица, вид сбоку"
+>
+  <defs>
+    <linearGradient id="customSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7fbfe" />
+      <stop offset="100%" stop-color="#e7f1f8" />
+    </linearGradient>
+    <linearGradient id="customGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4fcff" />
+      <stop offset="100%" stop-color="#c5e8f6" />
+    </linearGradient>
+  </defs>
+
+  <rect width="620" height="480" fill="url(#customSky)" />
+  <circle cx="300" cy="72" r="34" fill="rgba(48,177,232,0.16)" />
+  <circle cx="300" cy="72" r="20" fill="rgba(48,177,232,0.18)" />
+  <g fill="rgba(255,255,255,0.85)">
+    <ellipse cx="108" cy="78" rx="32" ry="14" />
+    <ellipse cx="134" cy="72" rx="22" ry="14" />
+    <ellipse cx="86" cy="76" rx="16" ry="10" />
+  </g>
+
+  <rect x="0" y="412" width="620" height="68" fill="#e3eef6" />
+  <ellipse
+    cx="300"
+    cy="418"
+    rx="250"
+    ry="11"
+    fill="rgba(15,39,68,0.07)"
+  />
+
+  <g>
+    <polygon
+      points="78,186 170,118 262,186"
+      fill="#fff"
+      stroke="#0e7ba8"
+      stroke-width="1.7"
+      stroke-linejoin="round"
+    />
+    <rect
+      x="74"
+      y="180"
+      width="192"
+      height="14"
+      rx="2"
+      fill="#eef6fb"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <rect
+      x="96"
+      y="194"
+      width="148"
+      height="70"
+      fill="rgba(255,255,255,0.72)"
+      stroke="#0e7ba8"
+      stroke-width="1.7"
+    />
+    <line
+      x1="96"
+      y1="216"
+      x2="244"
+      y2="216"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.2"
+    />
+    <rect
+      x="96"
+      y="272"
+      width="148"
+      height="92"
+      fill="#fff"
+      stroke="#0e7ba8"
+      stroke-width="1.7"
+    />
+    <line
+      x1="96"
+      y1="302"
+      x2="244"
+      y2="302"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.2"
+    />
+    <line
+      x1="96"
+      y1="332"
+      x2="244"
+      y2="332"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.2"
+    />
+    <rect
+      x="146"
+      y="342"
+      width="48"
+      height="14"
+      rx="3"
+      fill="#fff7f8"
+      stroke="#990033"
+      stroke-width="1.6"
+    />
+    <rect
+      x="128"
+      y="364"
+      width="84"
+      height="8"
+      rx="1"
+      fill="#d7e6f1"
+      stroke="#0e7ba8"
+      stroke-width="1.3"
+    />
+    <rect
+      x="88"
+      y="364"
+      width="164"
+      height="12"
+      rx="1"
+      fill="#e7f1f8"
+      stroke="#0e7ba8"
+      stroke-width="1.5"
+    />
+    <rect
+      x="104"
+      y="376"
+      width="16"
+      height="24"
+      rx="1"
+      fill="#f7fbfe"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+    <rect
+      x="220"
+      y="376"
+      width="16"
+      height="24"
+      rx="1"
+      fill="#f7fbfe"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+    <g fill="#fff" stroke="#0e7ba8" stroke-width="1.2">
+      <ellipse cx="248" cy="330" rx="8" ry="4.5" />
+      <ellipse
+        cx="244"
+        cy="324"
+        rx="5.5"
+        ry="3"
+        fill="rgba(14,123,168,0.16)"
+      />
+      <ellipse
+        cx="252"
+        cy="325"
+        rx="4.5"
+        ry="2.6"
+        fill="rgba(14,123,168,0.12)"
+      />
+      <ellipse cx="214" cy="312" rx="7" ry="4" />
+      <ellipse
+        cx="210"
+        cy="307"
+        rx="5"
+        ry="2.8"
+        fill="rgba(14,123,168,0.16)"
+      />
+      <ellipse
+        cx="218"
+        cy="308"
+        rx="4"
+        ry="2.4"
+        fill="rgba(14,123,168,0.12)"
+      />
+    </g>
+  </g>
+
+  <g>
+    <path
+      d="M332 400 V292 C332 188 392 146 452 146 C512 146 572 188 572 292 V400 Z"
+      fill="url(#customGlass)"
+      stroke="#0e7ba8"
+      stroke-width="1.8"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M352 400 V304 C352 214 402 168 452 168 C502 168 552 214 552 304 V400"
+      fill="none"
+      stroke="rgba(14,123,168,0.55)"
+      stroke-width="1.4"
+    />
+    <path
+      d="M392 400 V286 C392 214 424 184 452 184 C480 184 512 214 512 286 V400"
+      fill="none"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.3"
+    />
+    <path
+      d="M332 318 H572 M352 360 H552"
+      fill="none"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.3"
+    />
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path
+        d="M378 398c2-24 8-46 4-68"
+        fill="none"
+        stroke="#0e7ba8"
+        stroke-width="1.6"
+      />
+      <path
+        d="M380 372c-18-2-26-16-18-26 12 3 22 12 20 22z"
+        fill="rgba(14,123,168,0.2)"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <path
+        d="M382 348c16-10 28-4 30 10-14 3-24 2-30-2z"
+        fill="rgba(14,123,168,0.16)"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <path
+        d="M374 386c-16 2-24-10-16-20 10 5 18 10 20 14z"
+        fill="rgba(14,123,168,0.14)"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <circle
+        cx="356"
+        cy="360"
+        r="4.6"
+        fill="#fff7f8"
+        stroke="#990033"
+        stroke-width="1.3"
+      />
+      <path
+        d="M356 355.6v-3.2"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <circle
+        cx="404"
+        cy="342"
+        r="4"
+        fill="#fff7f8"
+        stroke="#990033"
+        stroke-width="1.3"
+      />
+      <path
+        d="M404 338.2v-3"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <circle
+        cx="392"
+        cy="378"
+        r="5"
+        fill="#fff7f8"
+        stroke="#990033"
+        stroke-width="1.3"
+      />
+      <path
+        d="M392 373.2v-3"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <circle
+        cx="362"
+        cy="386"
+        r="3.6"
+        fill="#fff7f8"
+        stroke="#990033"
+        stroke-width="1.3"
+      />
+      <path
+        d="M362 382.6v-2.8"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+
+      <path
+        d="M518 398c-2-24-8-46-4-68"
+        fill="none"
+        stroke="#0e7ba8"
+        stroke-width="1.6"
+      />
+      <path
+        d="M516 372c18-2 26-16 18-26-12 3-22 12-20 22z"
+        fill="rgba(14,123,168,0.2)"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <path
+        d="M514 348c-16-10-28-4-30 10 14 3 24 2 30-2z"
+        fill="rgba(14,123,168,0.16)"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <path
+        d="M522 386c16 2 24-10 16-20-10 5-18 10-20 14z"
+        fill="rgba(14,123,168,0.14)"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <circle
+        cx="540"
+        cy="360"
+        r="4.6"
+        fill="#fff7f8"
+        stroke="#990033"
+        stroke-width="1.3"
+      />
+      <path
+        d="M540 355.6v-3.2"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <circle
+        cx="492"
+        cy="342"
+        r="4"
+        fill="#fff7f8"
+        stroke="#990033"
+        stroke-width="1.3"
+      />
+      <path
+        d="M492 338.2v-3"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <circle
+        cx="504"
+        cy="378"
+        r="5"
+        fill="#fff7f8"
+        stroke="#990033"
+        stroke-width="1.3"
+      />
+      <path
+        d="M504 373.2v-3"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+      <circle
+        cx="534"
+        cy="386"
+        r="3.6"
+        fill="#fff7f8"
+        stroke="#990033"
+        stroke-width="1.3"
+      />
+      <path
+        d="M534 382.6v-2.8"
+        stroke="#0e7ba8"
+        stroke-width="1.2"
+      />
+    </g>
+    <rect
+      x="424"
+      y="312"
+      width="56"
+      height="88"
+      rx="3"
+      fill="#fff7f8"
+      stroke="#990033"
+      stroke-width="1.8"
+    />
+    <rect
+      x="430"
+      y="322"
+      width="44"
+      height="30"
+      rx="2"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.2"
+    />
+    <rect
+      x="430"
+      y="358"
+      width="44"
+      height="30"
+      rx="2"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.2"
+    />
+    <circle cx="468" cy="376" r="2.4" fill="#990033" />
+  </g>
+
+  <line class="ground-line" x1="28" y1="412" x2="88" y2="412" />
+  <line class="ground-line" x1="560" y1="412" x2="592" y2="412" />
+</svg>

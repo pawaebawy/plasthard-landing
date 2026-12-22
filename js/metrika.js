@@ -1,14 +1,3 @@
-/**
- * Отслеживание кликов по элементам с атрибутом data-ym-event
- * и отправка соответствующих целей в Яндекс.Метрику.
- *
- * Поддерживаемые значения data-ym-event:
- *   email    -> click_email
- *   telegram -> click_telegram + click_messenger
- *   vk       -> click_vk       + click_messenger
- *   max      -> click_max      + click_messenger
- */
-
 const COUNTER_ID = 115012747;
 
 const EVENT_MAP = {

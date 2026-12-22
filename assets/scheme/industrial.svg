@@ -1,0 +1,269 @@
+<svg
+  class="scheme-svg scheme-scene scheme-scene--industrial"
+  viewBox="0 0 620 480"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-label="Промышленное здание с трубами, вид сбоку"
+>
+  <defs>
+    <linearGradient id="plantSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7fbfe" />
+      <stop offset="100%" stop-color="#e7f1f8" />
+    </linearGradient>
+    <linearGradient id="plantWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#eef4f9" />
+    </linearGradient>
+    <linearGradient id="plantGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4fcff" />
+      <stop offset="100%" stop-color="#b9e4f4" />
+    </linearGradient>
+  </defs>
+
+  <rect width="620" height="480" fill="url(#plantSky)" />
+  <circle cx="86" cy="64" r="28" fill="rgba(48,177,232,0.16)" />
+  <circle cx="86" cy="64" r="16" fill="rgba(48,177,232,0.18)" />
+  <g fill="rgba(255,255,255,0.85)">
+    <ellipse cx="500" cy="58" rx="30" ry="12" />
+    <ellipse cx="526" cy="52" rx="20" ry="12" />
+    <ellipse cx="478" cy="56" rx="16" ry="9" />
+  </g>
+
+  <rect x="0" y="412" width="620" height="68" fill="#e3eef6" />
+  <ellipse
+    cx="300"
+    cy="418"
+    rx="260"
+    ry="11"
+    fill="rgba(15,39,68,0.07)"
+  />
+
+  <g fill="none" stroke="#0e7ba8" stroke-linecap="round">
+    <path d="M24 340 H104" stroke-width="6" />
+    <path d="M24 366 H104" stroke-width="6" />
+    <path d="M24 392 H104" stroke-width="5" />
+    <path d="M40 326 V412" stroke-width="2.4" />
+    <path d="M68 326 V412" stroke-width="2.4" />
+    <path
+      d="M40 340 H68 M40 366 H68 M40 392 H68"
+      stroke-width="1.6"
+    />
+  </g>
+
+  <g>
+    <rect
+      x="96"
+      y="168"
+      width="392"
+      height="22"
+      rx="1"
+      fill="#f7fbfe"
+      stroke="#0e7ba8"
+      stroke-width="1.7"
+    />
+    <rect
+      x="150"
+      y="132"
+      width="210"
+      height="38"
+      fill="url(#plantWall)"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <path
+      d="M162 144 H348 M162 156 H348"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.3"
+    />
+    <rect
+      x="104"
+      y="188"
+      width="376"
+      height="208"
+      fill="url(#plantWall)"
+      stroke="#0e7ba8"
+      stroke-width="1.8"
+    />
+    <path
+      d="M104 248 H480 M104 308 H480"
+      stroke="rgba(14,123,168,0.28)"
+      stroke-width="1.3"
+    />
+    <rect
+      x="92"
+      y="394"
+      width="400"
+      height="12"
+      rx="1"
+      fill="#d7e6f1"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+
+    <rect
+      x="124"
+      y="208"
+      width="336"
+      height="22"
+      fill="url(#plantGlass)"
+      stroke="#0e7ba8"
+      stroke-width="1.3"
+    />
+    <path
+      d="M164 208 V230 M204 208 V230 M244 208 V230 M284 208 V230 M324 208 V230 M364 208 V230 M404 208 V230"
+      stroke="rgba(14,123,168,0.45)"
+      stroke-width="1.2"
+    />
+
+    <rect
+      x="124"
+      y="262"
+      width="70"
+      height="28"
+      rx="1"
+      fill="url(#plantGlass)"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+    <rect
+      x="206"
+      y="262"
+      width="70"
+      height="28"
+      rx="1"
+      fill="url(#plantGlass)"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+    <rect
+      x="288"
+      y="262"
+      width="70"
+      height="28"
+      rx="1"
+      fill="url(#plantGlass)"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+    <path
+      d="M147 262 V290 M229 262 V290 M311 262 V290"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.2"
+    />
+
+    <rect
+      x="214"
+      y="324"
+      width="112"
+      height="70"
+      fill="#f7fbfe"
+      stroke="#0e7ba8"
+      stroke-width="1.7"
+    />
+    <path d="M270 324 V394" stroke="#0e7ba8" stroke-width="1.4" />
+    <path
+      d="M226 352 H314"
+      stroke="rgba(14,123,168,0.4)"
+      stroke-width="1.3"
+    />
+    <circle cx="258" cy="360" r="2.3" fill="#990033" />
+    <circle cx="282" cy="360" r="2.3" fill="#990033" />
+
+    <rect
+      x="392"
+      y="332"
+      width="40"
+      height="62"
+      rx="2"
+      fill="#fff7f8"
+      stroke="#990033"
+      stroke-width="1.7"
+    />
+    <rect
+      x="398"
+      y="340"
+      width="28"
+      height="18"
+      rx="1"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.1"
+    />
+    <rect
+      x="398"
+      y="362"
+      width="28"
+      height="18"
+      rx="1"
+      fill="rgba(153,0,51,0.08)"
+      stroke="rgba(153,0,51,0.35)"
+      stroke-width="1.1"
+    />
+    <circle cx="422" cy="374" r="2" fill="#990033" />
+  </g>
+
+  <g>
+    <rect
+      x="214"
+      y="42"
+      width="14"
+      height="92"
+      fill="#f7fbfe"
+      stroke="#0e7ba8"
+      stroke-width="1.6"
+    />
+    <rect
+      x="208"
+      y="36"
+      width="26"
+      height="8"
+      rx="1"
+      fill="#fff"
+      stroke="#0e7ba8"
+      stroke-width="1.5"
+    />
+    <rect
+      x="172"
+      y="70"
+      width="10"
+      height="64"
+      fill="#f7fbfe"
+      stroke="#0e7ba8"
+      stroke-width="1.5"
+    />
+    <rect
+      x="167"
+      y="64"
+      width="20"
+      height="7"
+      rx="1"
+      fill="#fff"
+      stroke="#0e7ba8"
+      stroke-width="1.4"
+    />
+    <path
+      d="M174 62 C164 48 150 46 142 36"
+      fill="none"
+      stroke="rgba(14,123,168,0.35)"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+    <circle cx="150" cy="30" r="5" fill="rgba(14,123,168,0.12)" />
+    <circle
+      cx="138"
+      cy="22"
+      r="3.5"
+      fill="rgba(14,123,168,0.1)"
+    />
+  </g>
+
+  <g fill="none" stroke="#0e7ba8" stroke-linecap="round">
+    <path d="M480 344 H568" stroke-width="6" />
+    <path d="M480 370 H568" stroke-width="6" />
+    <path d="M480 396 H568" stroke-width="5" />
+    <path d="M516 330 V412" stroke-width="2.4" />
+  </g>
+
+  <line class="ground-line" x1="18" y1="412" x2="84" y2="412" />
+  <line class="ground-line" x1="508" y1="412" x2="600" y2="412" />
+</svg>
